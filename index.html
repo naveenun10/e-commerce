@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home - My E-Commerce Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <div class="logo">MyStore</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="cart.html" class="cart-link">
+            Cart <span class="cart-count">0</span>
+        </a>
+        <a href="checkout.html">Checkout</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h1>Welcome to MyStore!</h1>
+    <p>Best products at the best prices</p>
+    <a href="#products" class="btn">Shop Now</a>
+</section>
+
+<!-- Search and Filter Section -->
+<section class="search-filter">
+    <div class="search-container">
+        <input type="text" id="searchInput" placeholder="Search products..." class="search-input">
+        <button class="search-btn">🔍</button>
+    </div>
+    <div class="filter-container">
+        <select id="categoryFilter" class="filter-select">
+            <option value="all">All Categories</option>
+            <option value="electronics">Electronic Gadgets</option>
+            <option value="fashion">Fashion & Beauty</option>
+            <option value="home">Home & Living</option>
+            <option value="books">Books</option>
+            <option value="sports">Sports Item</option>
+        </select>
+        <select id="priceFilter" class="filter-select">
+            <option value="all">All Prices</option>
+            <option value="0-50">Under $50</option>
+            <option value="50-100">$50 - $100</option>
+            <option value="100-500">$100 - $500</option>
+            <option value="500+">$500+</option>
+        </select>
+        <button id="sortBtn" class="sort-btn">Sort by Price ↑</button>
+        <select id="subcategoryFilter" class="filter-select" style="display:none">
+            <option value="all">All Subcategories</option>
+            <option value="clothings">Clothings</option>
+            <option value="footwear">Footwear</option>
+            <option value="accessories">Accessories</option>
+        </select>
+    </div>
+</section>
+
+<!-- Products Section -->
+<section class="products" id="products">
+    <!-- Electronics Category -->
+    <div class="product-card" data-id="1" data-name="Wireless Headphones" data-price="99" data-category="electronics" data-rating="4.8">
+        <div class="product-badge">Best Seller</div>
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop" alt="Wireless Headphones">
+        <h3>Premium Wireless Headphones</h3>
+        <div class="rating">
+            <span class="stars">★★★★★</span>
+            <span class="rating-text">(4.8)</span>
+        </div>
+        <p class="price">$99</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="1">♡</button>
+            <button class="quick-view" data-id="1">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="2" data-name="Smart Watch" data-price="199" data-category="electronics" data-rating="4.6">
+        <div class="product-badge sale">Sale</div>
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop" alt="Smart Watch">
+        <h3>Smart Fitness Watch</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.6)</span>
+        </div>
+        <p class="price">$199 <span class="old-price">$249</span></p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="2">♡</button>
+            <button class="quick-view" data-id="2">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="3" data-name="Laptop" data-price="899" data-category="electronics" data-rating="4.9">
+        <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=300&fit=crop" alt="Laptop">
+        <h3>Ultrabook Laptop</h3>
+        <div class="rating">
+            <span class="stars">★★★★★</span>
+            <span class="rating-text">(4.9)</span>
+        </div>
+        <p class="price">$899</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="3">♡</button>
+            <button class="quick-view" data-id="3">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="4" data-name="Smartphone" data-price="699" data-category="electronics" data-rating="4.7">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=300&fit=crop" alt="Smartphone">
+        <h3>Latest Smartphone</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.7)</span>
+        </div>
+        <p class="price">$699</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="4">♡</button>
+            <button class="quick-view" data-id="4">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="5" data-name="Camera" data-price="599" data-category="electronics" data-rating="4.8">
+        <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=400&h=300&fit=crop" alt="Camera">
+        <h3>Professional Camera</h3>
+        <div class="rating">
+            <span class="stars">★★★★★</span>
+            <span class="rating-text">(4.8)</span>
+        </div>
+        <p class="price">$599</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="5">♡</button>
+            <button class="quick-view" data-id="5">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="6" data-name="Gaming Console" data-price="399" data-category="electronics" data-rating="4.5">
+        <img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=400&h=300&fit=crop" alt="Gaming Console">
+        <h3>Gaming Console</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.5)</span>
+        </div>
+        <p class="price">$399</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="6">♡</button>
+            <button class="quick-view" data-id="6">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="11" data-name="Bluetooth Speaker" data-price="79" data-category="electronics" data-rating="4.5">
+        <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=300&fit=crop" alt="Bluetooth Speaker">
+        <h3>Portable Bluetooth Speaker</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.5)</span>
+        </div>
+        <p class="price">$79</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="11">♡</button>
+            <button class="quick-view" data-id="11">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="13" data-name="Tablet" data-price="349" data-category="electronics" data-rating="4.4">
+        <img src="https://images.unsplash.com/photo-1561154464-82ee9adf2574?w=400&h=300&fit=crop" alt="Tablet">
+        <h3>10-inch Tablet</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.4)</span>
+        </div>
+        <p class="price">$349</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="13">♡</button>
+            <button class="quick-view" data-id="13">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="14" data-name="Gaming Mouse" data-price="89" data-category="electronics" data-rating="4.6">
+        <img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400&h=300&fit=crop" alt="Gaming Mouse">
+        <h3>RGB Gaming Mouse</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.6)</span>
+        </div>
+        <p class="price">$89</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="14">♡</button>
+            <button class="quick-view" data-id="14">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="15" data-name="Mechanical Keyboard" data-price="129" data-category="electronics" data-rating="4.7">
+        <img src="https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=400&h=300&fit=crop" alt="Mechanical Keyboard">
+        <h3>Mechanical Keyboard</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.7)</span>
+        </div>
+        <p class="price">$129</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="15">♡</button>
+            <button class="quick-view" data-id="15">👁</button>
+        </div>
+    </div>
+    
+    <!-- Fashion Category -->
+    <div class="product-card" data-id="7" data-name="Running Shoes" data-price="129" data-category="fashion" data-subcategory="footwear" data-rating="4.6">
+        <img src="https://source.unsplash.com/400x300/?running-shoes" alt="Running Shoes">
+        <h3>Premium Running Shoes</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.6)</span>
+        </div>
+        <p class="price">$129</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="7">♡</button>
+            <button class="quick-view" data-id="7">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="16" data-name="Leather Jacket" data-price="199" data-category="fashion" data-subcategory="clothings" data-rating="4.5">
+        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=300&fit=crop" alt="Leather Jacket">
+        <h3>Genuine Leather Jacket</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.5)</span>
+        </div>
+        <p class="price">$199</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="16">♡</button>
+            <button class="quick-view" data-id="16">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="17" data-name="Designer Handbag" data-price="159" data-category="fashion" data-subcategory="accessories" data-rating="4.8">
+        <div class="product-badge">New</div>
+        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=300&fit=crop" alt="Designer Handbag">
+        <h3>Designer Handbag</h3>
+        <div class="rating">
+            <span class="stars">★★★★★</span>
+            <span class="rating-text">(4.8)</span>
+        </div>
+        <p class="price">$159</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="17">♡</button>
+            <button class="quick-view" data-id="17">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="18" data-name="Casual T-Shirt" data-price="29" data-category="fashion" data-subcategory="clothings" data-rating="4.3">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=300&fit=crop" alt="Casual T-Shirt">
+        <h3>Premium Cotton T-Shirt</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.3)</span>
+        </div>
+        <p class="price">$29</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="18">♡</button>
+            <button class="quick-view" data-id="18">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="19" data-name="Sunglasses" data-price="89" data-category="fashion" data-subcategory="accessories" data-rating="4.4">
+        <img src="https://images.unsplash.com/photo-1511499767150-a48a237f9cba?w=400&h=300&fit=crop" alt="Sunglasses">
+        <h3>UV Protection Sunglasses</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.4)</span>
+        </div>
+        <p class="price">$89</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="19">♡</button>
+            <button class="quick-view" data-id="19">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="20" data-name="Wristwatch" data-price="149" data-category="fashion" data-subcategory="accessories" data-rating="4.7">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop" alt="Wristwatch">
+        <h3>Classic Wristwatch</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.7)</span>
+        </div>
+        <p class="price">$149</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="20">♡</button>
+            <button class="quick-view" data-id="20">👁</button>
+        </div>
+    </div>
+    
+    <!-- Additional Fashion - Clothings -->
+    <div class="product-card" data-id="32" data-name="Men's Casual Shirt" data-price="39" data-category="fashion" data-subcategory="clothings" data-rating="4.4">
+        <img src="https://images.unsplash.com/photo-1520975922329-c7438e8ae8fc?w=400&h=300&fit=crop" alt="Men's Casual Shirt">
+        <h3>Men's Casual Shirt</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.4)</span>
+        </div>
+        <p class="price">$39</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="32">♡</button>
+            <button class="quick-view" data-id="32">👁</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-id="33" data-name="Basic Crew T-Shirt" data-price="19" data-category="fashion" data-subcategory="clothings" data-rating="4.3">
+        <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38?w=400&h=300&fit=crop" alt="Basic Crew T-Shirt">
+        <h3>Basic Crew T-Shirt</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.3)</span>
+        </div>
+        <p class="price">$19</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="33">♡</button>
+            <button class="quick-view" data-id="33">👁</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-id="34" data-name="Slim Fit Jeans" data-price="59" data-category="fashion" data-subcategory="clothings" data-rating="4.5">
+        <img src="https://images.unsplash.com/photo-1516826957135-700dedea698c?w=400&h=300&fit=crop" alt="Slim Fit Jeans">
+        <h3>Slim Fit Jeans</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.5)</span>
+        </div>
+        <p class="price">$59</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="34">♡</button>
+            <button class="quick-view" data-id="34">👁</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-id="35" data-name="Chinos Pants" data-price="49" data-category="fashion" data-subcategory="clothings" data-rating="4.4">
+        <img src="https://images.unsplash.com/photo-1548883354-94bcfe321b34?w=400&h=300&fit=crop" alt="Chinos Pants">
+        <h3>Chinos Pants</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.4)</span>
+        </div>
+        <p class="price">$49</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="35">♡</button>
+            <button class="quick-view" data-id="35">👁</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-id="36" data-name="Hoodie Sweatshirt" data-price="45" data-category="fashion" data-subcategory="clothings" data-rating="4.6">
+        <img src="https://images.unsplash.com/photo-1520975867597-1f99a2f0e9d2?w=400&h=300&fit=crop" alt="Hoodie Sweatshirt">
+        <h3>Hoodie Sweatshirt</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.6)</span>
+        </div>
+        <p class="price">$45</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="36">♡</button>
+            <button class="quick-view" data-id="36">👁</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-id="37" data-name="Summer Dress" data-price="69" data-category="fashion" data-subcategory="clothings" data-rating="4.5">
+        <img src="https://images.unsplash.com/photo-1520975661595-6453b70f4d69?w=400&h=300&fit=crop" alt="Summer Dress">
+        <h3>Summer Dress</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.5)</span>
+        </div>
+        <p class="price">$69</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="37">♡</button>
+            <button class="quick-view" data-id="37">👁</button>
+        </div>
+    </div>
+
+    <!-- Additional Fashion - Footwear -->
+    <div class="product-card" data-id="38" data-name="Formal Leather Shoes" data-price="109" data-category="fashion" data-subcategory="footwear" data-rating="4.6">
+        <img src="https://source.unsplash.com/400x300/?leather-shoes" alt="Formal Leather Shoes">
+        <h3>Formal Leather Shoes</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.6)</span>
+        </div>
+        <p class="price">$109</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="38">♡</button>
+            <button class="quick-view" data-id="38">👁</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-id="39" data-name="Suede Loafers" data-price="89" data-category="fashion" data-subcategory="footwear" data-rating="4.5">
+        <img src="https://source.unsplash.com/400x300/?loafers" alt="Suede Loafers">
+        <h3>Suede Loafers</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.5)</span>
+        </div>
+        <p class="price">$89</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="39">♡</button>
+            <button class="quick-view" data-id="39">👁</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-id="40" data-name="Strap Sandals" data-price="49" data-category="fashion" data-subcategory="footwear" data-rating="4.3">
+        <img src="https://source.unsplash.com/400x300/?sandals" alt="Strap Sandals">
+        <h3>Strap Sandals</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.3)</span>
+        </div>
+        <p class="price">$49</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="40">♡</button>
+            <button class="quick-view" data-id="40">👁</button>
+        </div>
+    </div>
+
+    <div class="product-card" data-id="41" data-name="Casual Sneakers" data-price="79" data-category="fashion" data-subcategory="footwear" data-rating="4.7">
+        <img src="https://source.unsplash.com/400x300/?sneakers" alt="Casual Sneakers">
+        <h3>Casual Sneakers</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.7)</span>
+        </div>
+        <p class="price">$79</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="41">♡</button>
+            <button class="quick-view" data-id="41">👁</button>
+        </div>
+    </div>
+    
+    <!-- Home & Garden Category -->
+    <div class="product-card" data-id="8" data-name="Coffee Maker" data-price="89" data-category="home" data-rating="4.7">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&h=300&fit=crop" alt="Coffee Maker">
+        <h3>Smart Coffee Maker</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.7)</span>
+        </div>
+        <p class="price">$89</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="8">♡</button>
+            <button class="quick-view" data-id="8">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="12" data-name="Desk Lamp" data-price="65" data-category="home" data-rating="4.3">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop" alt="Desk Lamp">
+        <h3>LED Desk Lamp</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.3)</span>
+        </div>
+        <p class="price">$65</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="12">♡</button>
+            <button class="quick-view" data-id="12">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="21" data-name="Air Purifier" data-price="199" data-category="home" data-rating="4.6">
+        <img src="https://images.unsplash.com/photo-1581578731548-c6a0c3f2f4c1?w=400&h=300&fit=crop" alt="Air Purifier">
+        <h3>HEPA Air Purifier</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.6)</span>
+        </div>
+        <p class="price">$199</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="21">♡</button>
+            <button class="quick-view" data-id="21">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="22" data-name="Vacuum Cleaner" data-price="299" data-category="home" data-rating="4.5">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop" alt="Vacuum Cleaner">
+        <h3>Robot Vacuum Cleaner</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.5)</span>
+        </div>
+        <p class="price">$299</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="22">♡</button>
+            <button class="quick-view" data-id="22">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="23" data-name="Plant Pot" data-price="39" data-category="home" data-rating="4.2">
+        <img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=400&h=300&fit=crop" alt="Plant Pot">
+        <h3>Ceramic Plant Pot Set</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.2)</span>
+        </div>
+        <p class="price">$39</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="23">♡</button>
+            <button class="quick-view" data-id="23">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="24" data-name="Throw Pillow" data-price="25" data-category="home" data-rating="4.1">
+        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=300&fit=crop" alt="Throw Pillow">
+        <h3>Decorative Throw Pillow</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.1)</span>
+        </div>
+        <p class="price">$25</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="24">♡</button>
+            <button class="quick-view" data-id="24">👁</button>
+        </div>
+    </div>
+    
+    <!-- Sports Category -->
+    <div class="product-card" data-id="9" data-name="Yoga Mat" data-price="45" data-category="sports" data-rating="4.4">
+        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&h=300&fit=crop" alt="Yoga Mat">
+        <h3>Premium Yoga Mat</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.4)</span>
+        </div>
+        <p class="price">$45</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="9">♡</button>
+            <button class="quick-view" data-id="9">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="25" data-name="Dumbbells" data-price="79" data-category="sports" data-rating="4.6">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop" alt="Dumbbells">
+        <h3>Adjustable Dumbbells</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.6)</span>
+        </div>
+        <p class="price">$79</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="25">♡</button>
+            <button class="quick-view" data-id="25">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="26" data-name="Basketball" data-price="35" data-category="sports" data-rating="4.3">
+        <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=400&h=300&fit=crop" alt="Basketball">
+        <h3>Professional Basketball</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.3)</span>
+        </div>
+        <p class="price">$35</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="26">♡</button>
+            <button class="quick-view" data-id="26">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="27" data-name="Tennis Racket" data-price="89" data-category="sports" data-rating="4.5">
+        <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=400&h=300&fit=crop" alt="Tennis Racket">
+        <h3>Carbon Fiber Tennis Racket</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.5)</span>
+        </div>
+        <p class="price">$89</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="27">♡</button>
+            <button class="quick-view" data-id="27">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="28" data-name="Resistance Bands" data-price="29" data-category="sports" data-rating="4.2">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop" alt="Resistance Bands">
+        <h3>Resistance Band Set</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.2)</span>
+        </div>
+        <p class="price">$29</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="28">♡</button>
+            <button class="quick-view" data-id="28">👁</button>
+        </div>
+    </div>
+    
+    <!-- Books Category -->
+    <div class="product-card" data-id="10" data-name="Book Collection" data-price="29" data-category="books" data-rating="4.8">
+        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400&h=300&fit=crop" alt="Book Collection">
+        <h3>Programming Book Set</h3>
+        <div class="rating">
+            <span class="stars">★★★★★</span>
+            <span class="rating-text">(4.8)</span>
+        </div>
+        <p class="price">$29</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="10">♡</button>
+            <button class="quick-view" data-id="10">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="29" data-name="Cookbook" data-price="24" data-category="books" data-rating="4.6">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop" alt="Cookbook">
+        <h3>Gourmet Cookbook</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.6)</span>
+        </div>
+        <p class="price">$24</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="29">♡</button>
+            <button class="quick-view" data-id="29">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="30" data-name="Novel" data-price="18" data-category="books" data-rating="4.7">
+        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400&h=300&fit=crop" alt="Novel">
+        <h3>Bestselling Novel</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.7)</span>
+        </div>
+        <p class="price">$18</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="30">♡</button>
+            <button class="quick-view" data-id="30">👁</button>
+        </div>
+    </div>
+    
+    <div class="product-card" data-id="31" data-name="Self-Help Book" data-price="22" data-category="books" data-rating="4.4">
+        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400&h=300&fit=crop" alt="Self-Help Book">
+        <h3>Personal Development Guide</h3>
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-text">(4.4)</span>
+        </div>
+        <p class="price">$22</p>
+        <div class="product-actions">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="wishlist-btn" data-id="31">♡</button>
+            <button class="quick-view" data-id="31">👁</button>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2025 MyStore. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

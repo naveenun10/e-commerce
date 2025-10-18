@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout - MyStore</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="logo">MyStore</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart</a>
+        <a href="checkout.html">Checkout</a>
+    </nav>
+</header>
+
+<main>
+    <section class="checkout">
+        <h2>Checkout</h2>
+        
+        <!-- Order Summary -->
+        <div class="order-summary">
+            <h3>Order Summary</h3>
+            <ul class="checkout-items"></ul>
+            <div class="checkout-total"></div>
+        </div>
+
+        <!-- Payment Methods -->
+        <div class="payment-methods">
+            <h3>Payment Method</h3>
+            <div class="payment-options">
+                <div class="payment-option active" data-method="card">
+                    <input type="radio" id="card-payment" name="payment" value="card" checked>
+                    <label for="card-payment">
+                        <div class="payment-icon">💳</div>
+                        <span>Credit/Debit Card</span>
+                    </label>
+                </div>
+                
+                <div class="payment-option" data-method="paypal">
+                    <input type="radio" id="paypal-payment" name="payment" value="paypal">
+                    <label for="paypal-payment">
+                        <div class="payment-icon">🅿️</div>
+                        <span>PayPal</span>
+                    </label>
+                </div>
+                
+                <div class="payment-option" data-method="apple">
+                    <input type="radio" id="apple-payment" name="payment" value="apple">
+                    <label for="apple-payment">
+                        <div class="payment-icon">🍎</div>
+                        <span>Apple Pay</span>
+                    </label>
+                </div>
+                
+                <div class="payment-option" data-method="google">
+                    <input type="radio" id="google-payment" name="payment" value="google">
+                    <label for="google-payment">
+                        <div class="payment-icon">G</div>
+                        <span>Google Pay</span>
+                    </label>
+                </div>
+                
+                <div class="payment-option" data-method="bank">
+                    <input type="radio" id="bank-payment" name="payment" value="bank">
+                    <label for="bank-payment">
+                        <div class="payment-icon">🏦</div>
+                        <span>Bank Transfer</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Billing Information -->
+        <div class="billing-info">
+            <h3>Billing Information</h3>
+            <form id="checkoutForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">First Name</label>
+                        <input type="text" id="firstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name</label>
+                        <input type="text" id="lastName" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Street Address</label>
+                    <input type="text" id="address" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="city">City</label>
+                        <input type="text" id="city" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="state">State</label>
+                        <input type="text" id="state" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="zip">ZIP Code</label>
+                        <input type="text" id="zip" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="country">Country</label>
+                    <select id="country" required>
+                        <option value="">Select Country</option>
+                        <option value="US">United States</option>
+                        <option value="CA">Canada</option>
+                        <option value="UK">United Kingdom</option>
+                        <option value="AU">Australia</option>
+                        <option value="DE">Germany</option>
+                        <option value="FR">France</option>
+                        <option value="IT">Italy</option>
+                        <option value="ES">Spain</option>
+                        <option value="JP">Japan</option>
+                        <option value="IN">India</option>
+                    </select>
+                </div>
+            </form>
+        </div>
+
+        <!-- Payment Details (Credit Card) -->
+        <div class="payment-details" id="cardDetails">
+            <h3>Card Details</h3>
+            <div class="card-form">
+                <div class="form-group">
+                    <label for="cardNumber">Card Number</label>
+                    <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19" required>
+                    <div class="card-icons">
+                        <span class="card-icon visa">💳</span>
+                        <span class="card-icon mastercard">💳</span>
+                        <span class="card-icon amex">💳</span>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="expiryDate">Expiry Date</label>
+                        <input type="text" id="expiryDate" placeholder="MM/YY" maxlength="5" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cvv">CVV</label>
+                        <input type="text" id="cvv" placeholder="123" maxlength="4" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="cardName">Name on Card</label>
+                    <input type="text" id="cardName" required>
+                </div>
+            </div>
+        </div>
+
+        <!-- PayPal Details -->
+        <div class="payment-details" id="paypalDetails" style="display: none;">
+            <div class="paypal-info">
+                <div class="paypal-logo">🅿️ PayPal</div>
+                <p>You will be redirected to PayPal to complete your payment securely.</p>
+                <div class="paypal-benefits">
+                    <div class="benefit">✓ Secure payment</div>
+                    <div class="benefit">✓ Buyer protection</div>
+                    <div class="benefit">✓ No additional fees</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Apple Pay Details -->
+        <div class="payment-details" id="appleDetails" style="display: none;">
+            <div class="apple-pay-info">
+                <div class="apple-logo">🍎 Apple Pay</div>
+                <p>Complete your purchase with Touch ID or Face ID on your Apple device.</p>
+                <div class="apple-benefits">
+                    <div class="benefit">✓ Touch ID / Face ID</div>
+                    <div class="benefit">✓ Secure & Private</div>
+                    <div class="benefit">✓ Fast checkout</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Google Pay Details -->
+        <div class="payment-details" id="googleDetails" style="display: none;">
+            <div class="google-pay-info">
+                <div class="google-logo">G Google Pay</div>
+                <p>Pay quickly and securely with your Google account.</p>
+                <div class="google-benefits">
+                    <div class="benefit">✓ One-tap payment</div>
+                    <div class="benefit">✓ Secure encryption</div>
+                    <div class="benefit">✓ Fast & easy</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bank Transfer Details -->
+        <div class="payment-details" id="bankDetails" style="display: none;">
+            <div class="bank-info">
+                <div class="bank-logo">🏦 Bank Transfer</div>
+                <p>Complete your purchase with a direct bank transfer.</p>
+                <div class="bank-details">
+                    <div class="detail">
+                        <strong>Account Name:</strong> MyStore Inc.
+                    </div>
+                    <div class="detail">
+                        <strong>Account Number:</strong> 1234567890
+                    </div>
+                    <div class="detail">
+                        <strong>Routing Number:</strong> 987654321
+                    </div>
+                    <div class="detail">
+                        <strong>Reference:</strong> Order #<span id="orderRef">12345</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Order Summary & Submit -->
+        <div class="order-actions">
+            <div class="order-total">
+                <div class="subtotal">
+                    <span>Subtotal:</span>
+                    <span id="subtotal">$0.00</span>
+                </div>
+                <div class="shipping">
+                    <span>Shipping:</span>
+                    <span id="shipping">$9.99</span>
+                </div>
+                <div class="tax">
+                    <span>Tax:</span>
+                    <span id="tax">$0.00</span>
+                </div>
+                <div class="total">
+                    <span>Total:</span>
+                    <span id="total">$0.00</span>
+                </div>
+            </div>
+
+            <div class="terms">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="terms" required>
+                    <span class="checkmark"></span>
+                    I agree to the <a href="#" class="terms-link">Terms & Conditions</a> and <a href="#" class="privacy-link">Privacy Policy</a>
+                </label>
+            </div>
+
+            <button type="submit" id="placeOrderBtn" class="place-order-btn">
+                <span class="btn-text">Place Order</span>
+                <span class="btn-loading" style="display: none;">Processing...</span>
+            </button>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 MyStore. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
